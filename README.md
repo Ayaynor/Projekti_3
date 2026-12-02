@@ -19,13 +19,13 @@ Luoda verkkosivusto, jonka ideana on toimia henkilökohtaisena muistilistana asi
 
 **Ei koettu tarvetta piirtää uusia versioita, sillä pohja vastaa alkuperäistä. Lisäksi ainoa rautalankamalliin lisättävä ns. suurempi muutos olisi ollut kaikki unelmat yhteen laskeva laskuri**
 Työpöytämalli:
-![Työpöytämalli verkkosivusta](Images/WireframeDesktop.png)
+![Työpöytämalli verkkosivusta](images/WireframeDesktop.png)
 Mobiilimalli:
-![Mobiilimalli verkkosivusta](Images/WireframeMobile.png)
+![Mobiilimalli verkkosivusta](images/WireframeMobile.png)
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Projekti3_BucketList](...)
+- **Julkaistu sovellus:** [Projekti3_BucketList](**lisää linkki**)
 - **GitHub-repositorio:** [Projekti3_Repository](https://github.com/Ayaynor/Projekti_3)
 - **Aiempi versio:** [Bucket List - Elina & Ronja](https://elinasofia.github.io/Projekti_1_DOM_Skriptaus/)
 
@@ -58,7 +58,7 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 ## Sovelluksen käyttö
 
 Instructions:
-1. Open the webpage -> [add link here]
+1. Open the webpage -> [**lisää linkki**]
 2. Fill in what you want to achieve and select a relevant category.
 3. Click the "Add item"-button. (The dream will be placed according to the category you selected)
 4. When you have completed a dream, click the checkbox on the right. (Confetti & toast will appear, completed items move to the bottom, and counters update accordingly)
@@ -74,13 +74,13 @@ Instructions:
 ## Kuvakaappaukset
 
 Toimiva verkkosivu:
-![Toimiva verkkosivu](Images/working_webpage.png)
+![Toimiva verkkosivu](images/working_webpage.png)
 
 Teksti alle 3 merkkiä - error:
-![Teksti alle 3 merkkiä - error](Images/text_length_error.png)
+![Teksti alle 3 merkkiä - error](images/text_length_error.png)
 
 Kategoria ei valittuna - error:
-![Kategoria ei valittuna - error](Images/category_error.png)
+![Kategoria ei valittuna - error](images/category_error.png)
 
 ## Tunnetut virheet / puutteet
 
