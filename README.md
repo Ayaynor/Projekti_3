@@ -28,7 +28,7 @@ Mobiilimalli:
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Projekti3_BucketList](**MUISTA LISÄTÄ LINKKI**)
+- **Julkaistu sovellus:** [Projekti3_BucketList](https://projekti3bucketlist.netlify.app/)
 - **GitHub-repositorio:** [Projekti3_Repository](https://github.com/Ayaynor/Projekti_3)
 - **Aiempi versio:** [Bucket List - Elina & Ronja](https://elinasofia.github.io/Projekti_1_DOM_Skriptaus/)
 
@@ -61,7 +61,7 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 ## Sovelluksen käyttö
 
 Instructions:
-1. Open the webpage -> [**MUISTA LISÄTÄ LINKKI**]
+1. Open the webpage -> [(https://projekti3bucketlist.netlify.app/)]
 2. Fill in what you want to achieve and select a relevant category.
 3. Click the "Add item"-button. (The dream will be placed according to the category you selected)
 4. When you have completed a dream, click the checkbox on the right. (Confetti & toast will appear, completed items move to the bottom, and counters update accordingly)
