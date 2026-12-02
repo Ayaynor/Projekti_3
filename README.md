@@ -7,6 +7,8 @@
 ### Projektin idea
 
 Luoda verkkosivusto, jonka ideana on toimia henkilökohtaisena muistilistana asioista, saavutuksista ja kokemuksista, joita henkilö haluaa kokea oman elämän aikana
+
+
 **Nyt kuitenkin projekti1 verrattuna paranneltuna versiona**
 
 ### Suunnitellut toiminnot
@@ -18,6 +20,7 @@ Luoda verkkosivusto, jonka ideana on toimia henkilökohtaisena muistilistana asi
 ### Rautalankamalli / luonnos
 
 **Ei koettu tarvetta piirtää uusia versioita, sillä pohja vastaa alkuperäistä. Lisäksi ainoa rautalankamalliin lisättävä ns. suurempi muutos olisi ollut kaikki unelmat yhteen laskeva laskuri**
+
 Työpöytämalli:
 ![Työpöytämalli verkkosivusta](images/WireframeDesktop.png)
 Mobiilimalli:
@@ -25,7 +28,7 @@ Mobiilimalli:
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Projekti3_BucketList](**lisää linkki**)
+- **Julkaistu sovellus:** [Projekti3_BucketList](**MUISTA LISÄTÄ LINKKI**)
 - **GitHub-repositorio:** [Projekti3_Repository](https://github.com/Ayaynor/Projekti_3)
 - **Aiempi versio:** [Bucket List - Elina & Ronja](https://elinasofia.github.io/Projekti_1_DOM_Skriptaus/)
 
@@ -58,7 +61,7 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 ## Sovelluksen käyttö
 
 Instructions:
-1. Open the webpage -> [**lisää linkki**]
+1. Open the webpage -> [**MUISTA LISÄTÄ LINKKI**]
 2. Fill in what you want to achieve and select a relevant category.
 3. Click the "Add item"-button. (The dream will be placed according to the category you selected)
 4. When you have completed a dream, click the checkbox on the right. (Confetti & toast will appear, completed items move to the bottom, and counters update accordingly)
