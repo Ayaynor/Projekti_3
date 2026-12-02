@@ -1,58 +1,69 @@
-# Projektin nimi
+# Bucket list (jatkokehitetty versio)
 
-**Tekijä(t):** Kirjoita tähän oma nimesi / tekijöiden nimet
+**Tekijät:** Elina ja Ronja
 
 ## Projektisuunnitelma
 
 ### Projektin idea
 
-Kuvaile lyhyesti, mitä sovelluksesi tekee ja kenelle se on tarkoitettu.
+Luoda verkkosivusto, jonka ideana on toimia henkilökohtaisena muistilistana asioista, saavutuksista ja kokemuksista, joita henkilö haluaa kokea oman elämän aikana
+**Nyt kuitenkin projekti1 verrattuna paranneltuna versiona**
 
 ### Suunnitellut toiminnot
 
-Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
-
-- Toiminto 1
-- Toiminto 2
-- Toiminto 3
+- Asian, saavutuksen tai kokemuksen lisääminen listaan ja validointi (virheilmoitus tulee, jos vaatimukset eivät täyty)
+- Toteutuneen asian, saavutuksen tai kokemuksen merkintä suoritetuksi (konfettien ja pienen ilmoituksen kera) tai poistaminen varmistuksen kautta, sekä tehtyjen asioiden automaattinen siirtyminen listan pohjalle
+- Toteutuneiden haaveiden/unelmien lukumäärä sekä kategoriakohtaisissa laskureissa että kokonaislaskurissa
 
 ### Rautalankamalli / luonnos
 
-Lisää tähän kuva käsin piirtämästäsi tai digitaalisesti tehdystä sovelluksen luonnoksesta. Luonnoksessa tulee näkyä sovelluksen pääasiallinen näkymä ja tärkeimmät elementit.
-
-Esimerkki kuvan lisäämisestä:
-
-![Rautalankamalli](img/wireframe.png)
+**Ei koettu tarvetta piirtää uusia versioita, sillä pohja vastaa alkuperäistä. Lisäksi ainoa rautalankamalliin lisättävä ns. suurempi muutos olisi ollut kaikki unelmat yhteen laskeva laskuri**
+Työpöytämalli:
+![Työpöytämalli verkkosivusta](Images/WireframeDesktop.png)
+Mobiilimalli:
+![Mobiilimalli verkkosivusta](Images/WireframeMobile.png)
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/yourusername/your-repository)
-- **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
+- **Julkaistu sovellus:** [Projekti3_BucketList](...)
+- **GitHub-repositorio:** [Projekti3_Repository](https://github.com/Ayaynor/Projekti_3)
+- **Aiempi versio:** [Bucket List - Elina & Ronja](https://elinasofia.github.io/Projekti_1_DOM_Skriptaus/)
 
 ## Tietoja sovelluksesta
 
-**[Projektin nimi]** on verkkosovellus, joka ...
+**[Bucket list]** on verkkosovellus, jonka tarkoitus on antaa käyttäjälle mahdollisuus listata haaveita ja unelmia.
 
-Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
+Käyttäjä voi kirjata haaveen tai unelman tekstikenttään, valita sille sopivaksi koetun kategorian alasvetovalikosta ja lisätä unelman kategorian mukaiseen korttiin.
+
+Valmiiksi määriteltyihin kategorioihin sisältyy:
+Travel & Experiences, Culture & Creativity, Lifestyle & Well-being
+
+Kun haave/unelma on kirjattu korttiin, voi käyttäjä klikata sen suoritetuksi tai poistaa sen kokonaan. Samalla sekä kategoriakohtaiset laskurit että yläreunan kokonaislaskuri päivittyvät, ja suoritetut haaveet siirtyvät automaattisesti listan alapuolelle.
+
+### Mitä muuttui aiempaan versioon verrattuna?
+
+- **Kokonaislaskuri ja automaattinen järjestys:** Mukaan lisättiin kokonaislaskuri kaikille unelmille yhteensä, ja ruksitut haaveet siirtyvät nyt automaattisesti listan pohjalle.
+- **jQuery ja ulkoiset kirjastot:** Perus-DOM-koodia siistittiin ja siirryttiin jQueryyn. Lisäksi mukaan tuotiin Canvas Confetti (konfetit suoritetusta haaveesta), SweetAlert2 (ilmoitukset ja varmistus poistoon) sekä Google Fonts (Playfair Display ja Quicksand).
+- **Ulkoasun hiominen:** Muutettiin visuaalista ilmettä alkuperäisestä
 
 ## Teknologiat
 
 Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 
-- HTML – sivun rakenne
+- HTML – sivun rakenne ja ulkoisten kirjastojen/fonttien tuominen
 - CSS – ulkoasu ja asettelu
-- JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
-- localStorage – tietojen tallentaminen selaimeen, jos käytit sitä
+- JavaScript ja jQuery – toiminnallisuus, DOM-scriptaus, lomakkeen validointi, listan järjestäminen, animaatiot sekä konfetti- ja popup-kirjastojen käyttö
+- localStorage – tietojen tallentaminen selaimeen
 
 ## Sovelluksen käyttö
 
-Kirjoita lyhyet käyttöohjeet sovellukselle.
-
-1. Avaa julkaistu sovellus yllä olevasta linkistä.
-2. Täytä lomakkeen kentät.
-3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
-4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
+Instructions:
+1. Open the webpage -> [add link here]
+2. Fill in what you want to achieve and select a relevant category.
+3. Click the "Add item"-button. (The dream will be placed according to the category you selected)
+4. When you have completed a dream, click the checkbox on the right. (Confetti & toast will appear, completed items move to the bottom, and counters update accordingly)
+5. If you want to delete a dream, click the "x" (delete-button) and confirm that you want to delete it by clicking the delete button on the pop-up.
+6. All dreams will be saved to your Local Storage, so even if you leave the site, it will remember what was there.
 
 ## Sovelluksen käynnistäminen paikallisesti
 
@@ -62,50 +73,72 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 ## Kuvakaappaukset
 
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
+Toimiva verkkosivu:
+![Toimiva verkkosivu](Images/working_webpage.png)
 
-Esimerkki kuvan lisäämisestä:
+Teksti alle 3 merkkiä - error:
+![Teksti alle 3 merkkiä - error](Images/text_length_error.png)
 
-![Kuvakaappaus sovelluksesta](img/screenshot.png)
+Kategoria ei valittuna - error:
+![Kategoria ei valittuna - error](Images/category_error.png)
 
 ## Tunnetut virheet / puutteet
 
-Kerro, jos sovelluksessa on tunnettuja virheitä, puuttuvia toimintoja tai muita rajoituksia.
-
-Jos tunnettuja virheitä ei ole, kirjoita: **Ei tunnettuja virheitä.**
+**Ei tunnettuja virheitä.**
 
 ## Työn jakautuminen
 
-*Täytä tämä osio vain, jos teit projektin parityönä.*
+Projekti toteutettiin yhteistyönä Discordin välityksellä ja työ jakautui tasapuolisesti. 
 
-Kuvaile, miten työ jakautui ja miten yhteistyö sujui.
-
-- Tekijä 1: ...
-- Tekijä 2: ...
+- Tekijä 1: Elina Miasnikova
+- Tekijä 2: Ronja Huotari
 
 ## Oma arvio ja oppimisen reflektointi
 
-Pohdi työtäsi ja oppimisprosessiasi.
+### Kehitys ja vertailu vanhaan versioon
 
-- Missä onnistuin?
-- Mikä oli haastavaa?
-- Mitä parantaisin, jos aikaa olisi enemmän?
-- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta?
-- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
-- Oma arvio projektista: **xx/10 pistettä**
+- **Toiminnallisuus ja fiilis:** Ensimmäisessä versiossa oli hyvät perustoiminnot, ja nyt saatiin mukaan juuri niitä asioita, joita aiemmin toivottiin (kuten kokonaislaskuri ja ruksittujen siirtyminen listan pohjalle) sekä kivat lisäefektit ja varmistukset.
+- **Koodi ja ylläpito:** jQueryn ja yhteisen kategorialistan myötä koodi tuntuu selkeämmältä, ja ulkoiset kirjastot toivat valmiita juttuja ilman että kaikkea tarvitsi rakentaa tyhjästä.
+
+### Reflektointi
+
+- Missä onnistuin? Meidän mielestä toteutunut verkkosivu on kaikinpuolin onnistunut omien ja tehtävänannon mukaisten tavoitteiden mukaisesti (-video).
+
+- Mikä oli haastavaa? Tuntui, että tässä projektissa mieleen ei jäänyt mitään erityisen haastavaa.
+
+- Mitä parantaisin, jos aikaa olisi enemmän? Alkuperäisessäkin projektissa mainittiin jo kirjatun unelman muokkaamisesta jälkikäteen. Tätä ei kuitenkaan nyt toteutettu, eli se voisi olla sellainen seikka.
+
+- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta? Ainakin valmiiden kirjastojen (Canvas Confetti ja SweetAlert2) hyödyntäminen.
+
+- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? Ei tule mainittavaa mieleen.
+
+- Oma arvio projektista: **8/10 pistettä**
 
 ## Lähteet ja kiitokset
 
-Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
+- Kurssimateriaali
+- [W3Schools](https://www.w3schools.com/)
+- [W3Schools – jQuery Get Started](https://www.w3schools.com/jquery/jquery_get_started.asp)
+- [MDN Web Docs](https://developer.mozilla.org/en-US/)
+- [Canvas Confetti](https://www.npmjs.com/package/canvas-confetti)
+- [SweetAlert2](https://sweetalert2.github.io/)
+- [Google Fonts](https://fonts.google.com/)
 
-Jos käytit ChatGPT:tä, GitHub Copilotia tai muuta tekoälytyökalua, mainitse se tässä ja kerro lyhyesti, miten se tuki työskentelyäsi.
+- Kuvat:
+  - Taustakuva - Vapaasti käytettävä kuva Pixabayn kuvapankista
+  - Wireframet - Itse piirretty Krita sovelluksella ja piirtopöydällä
+  - Kuvakaappaukset omasta tekeleestä.
 
-- [Lähteen tai tutoriaalin nimi](https://example.com/)
-- [Kuvalähde](https://example.com/)
-- Käytetty tekoälytyökalu: ...
-  - Miten työkalua käytettiin: ...
+- Käytetty tekoälytyökalu: Copilot
+  - Miten työkalua käytettiin: VS Coden sisällä käytetty kirjaamisen nopeuttamiseksi, kun ehdotus vastannut sitä mitä aiottu kirjata.
 
-  ## Lisenssi
+- Käytetty tekoälytyökalu: Gemini
+  - Ideoiminen
+
+- Käytetty tekoälytyökalu: Claude
+  - Koodin eheyden varmistaminen.
+
+## Lisenssi
 
 Tämä projekti on lisensoitu MIT-lisenssillä.
 

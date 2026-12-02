@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucket List - Elina & Ronja</title>
+    <!-- Tehty muutos: Haetaan fontit google fontsista-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>Bucket List</h1>
+    <!-- Tehty muutos: Lisätty unelmien kokonaislaskuri-->
+    <div id="total-counter" class="total-counter">Total dreams: 0 / 0</div>
+
+    <!-- Lomake unelmia varten -->
+    <div class="form-container">
+        <form id="bucket-form">
+            <input type="text" id="item-input" placeholder="What do you want to achieve?">
+
+            <select id="category-select">
+                <option value="">Select a category...</option>
+                <option value="cat-travel">Travel & Experiences</option>
+                <option value="cat-culture">Culture & Creativity</option>
+                <option value="cat-lifestyle">Lifestyle & Well-being</option>
+            </select>
+
+            <button type="submit">Add item</button>
+        </form>
+        <!-- Virheilmoituksen paikka -->
+        <p id="error-message" class="error-text"></p>
+    </div>
+
+    <!-- Kategoria-kortit -->
+    <div class="categories-grid">
+
+        <!-- Ensimmäinen kategoria -->
+        <div class="category-card">
+            <h2>Travel & Experiences</h2>
+            <ul id="cat-travel" class="item-list"></ul>
+            <div class="counter" id="counter-cat-travel">0 / 0</div>
+        </div>
+
+        <!-- Toinen kategoria -->
+        <div class="category-card">
+            <h2>Culture & Creativity</h2>
+            <ul id="cat-culture" class="item-list"></ul>
+            <div class="counter" id="counter-cat-culture">0 / 0</div>
+        </div>
+
+        <!-- Kolmas kategoria -->
+        <div class="category-card">
+            <h2>Lifestyle & Well-being</h2>
+            <ul id="cat-lifestyle" class="item-list"></ul>
+            <div class="counter" id="counter-cat-lifestyle">0 / 0</div>
+        </div>
+
+    </div>
+
+    <!-- Tehty muutos: haetaan jQuery, konfetit ja popupit -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
